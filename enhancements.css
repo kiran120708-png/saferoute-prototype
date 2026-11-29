@@ -1,0 +1,29 @@
+:root { --sr-navy:#101d3a; --sr-purple:#5b51a5; --sr-teal:#178c91; --sr-line:#dfe5ee; }
+.sr-maps-action { display:inline-flex; align-items:center; gap:8px; margin:10px 0 0; padding:10px 14px; border:1px solid #d7deeb; border-radius:12px; color:var(--sr-navy); background:#fff; font:700 13px inherit; cursor:pointer; }
+.sr-maps-action:hover { border-color:var(--sr-purple); background:#f7f6ff; }
+.sr-live-note { margin:8px 0; padding:10px 12px; border-radius:12px; background:#eef7f8; color:#22565e; font-size:13px; line-height:1.5; }
+.sr-sos-card { display:grid; gap:12px; margin:18px 0; padding:18px; border:1px solid #f2c5c8; border-radius:18px; background:#fff8f8; }
+.sr-sos-card h3 { margin:0; color:#8e1d28; font-size:18px; }
+.sr-sos-card p { margin:0; color:#4b5565; line-height:1.5; }
+.sr-sos-button { justify-self:start; min-height:48px; padding:12px 18px; border:0; border-radius:12px; background:#b4232d; color:white; font-weight:800; cursor:pointer; }
+.sr-sos-button[aria-pressed="true"] { background:#65151b; }
+.sr-sos-status { color:#77232a!important; font-weight:700; }
+.sr-home-sos { grid-template-columns:1fr auto; align-items:center; padding:14px 18px; border-color:#bd2832; background:#fff4f4; }
+.sr-home-sos h3 { font-size:17px; }
+.sr-home-sos p { font-size:13px; }
+.sr-home-sos .sr-sos-status { grid-column:1 / -1; }
+.sr-keyboard-launcher { position:fixed; z-index:1001; right:16px; bottom:84px; border:0; border-radius:999px; padding:12px 16px; background:#191f46; color:#fff; box-shadow:0 5px 18px #15214b35; font-weight:700; cursor:pointer; }
+.sr-keyboard { position:fixed; z-index:1002; left:50%; bottom:74px; transform:translateX(-50%); width:min(600px,calc(100vw - 20px)); padding:14px; border:1px solid #d8deeb; border-radius:18px; background:#fff; box-shadow:0 14px 50px #18244b40; }
+.sr-keyboard[hidden] { display:none; }
+.sr-keyboard-head { display:flex; justify-content:space-between; gap:12px; align-items:center; margin-bottom:10px; color:#162342; font-weight:800; }
+.sr-keyboard-head button { border:0; background:transparent; color:#34425c; font-size:22px; cursor:pointer; }
+.sr-keyboard input { width:100%; box-sizing:border-box; min-height:46px; padding:10px 12px; border:1px solid #cbd3e1; border-radius:10px; font-size:18px; letter-spacing:.08em; }
+.sr-key-count { color:#68738a; font-size:12px; text-align:right; margin:4px 2px 10px; }
+.sr-key-row { display:grid; grid-template-columns:repeat(10,minmax(0,1fr)); gap:5px; margin-top:6px; }
+.sr-key-row button { min-width:0; min-height:38px; padding:5px 2px; border:1px solid #d9dfeb; border-radius:8px; background:#f8f9fc; color:#1c2946; font-weight:700; cursor:pointer; }
+.sr-key-row button:focus-visible,.sr-keyboard button:focus-visible,.sr-keyboard input:focus-visible,.sr-maps-action:focus-visible,.sr-sos-button:focus-visible,.sr-keyboard-launcher:focus-visible { outline:3px solid #208b9a; outline-offset:2px; }
+.sr-key-row.sr-key-actions { grid-template-columns:repeat(3,1fr); }
+body.sr-keyboard-open { padding-bottom:210px; }
+@media(max-width:540px) { .sr-key-row { grid-template-columns:repeat(7,minmax(0,1fr)); } .sr-key-row button { min-height:42px; } .sr-keyboard-launcher { right:10px; bottom:78px; padding:10px 12px; font-size:12px; } .sr-keyboard { bottom:72px; } }
+@media(max-width:540px) { .sr-home-sos { grid-template-columns:1fr; } .sr-home-sos .sr-sos-button { width:100%; } }
+@media(prefers-reduced-motion:reduce) { .sr-keyboard,.sr-keyboard * { scroll-behavior:auto; transition:none!important; } }
